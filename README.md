@@ -115,20 +115,20 @@ Currently focus on **RAG**, **LLMs**, and **Agentic AI systems**, bringing softw
 
 <div data-importer="socials" align="center">
 
-  <a href="https://www.linkedin.com/in/chamherman/" target="_blank">
+  <a href="https://www.linkedin.com/in/chamherman/" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xOSAzYTIgMiAwIDAgMSAyIDJ2MTRhMiAyIDAgMCAxLTIgMkg1YTIgMiAwIDAgMS0yLTJWNWEyIDIgMCAwIDEgMi0yaDE0bS0uNSAxNS41di01LjNhMy4yNiAzLjI2IDAgMCAwLTMuMjYtMy4yNmMtLjg1IDAtMS44NC41Mi0yLjI4IDEuM3YtMS4xMUg5LjMydjguMzdoMi43OXYtNC45M2MwLS43Ny42Mi0xLjQgMS4zOS0xLjRhMS40IDEuNCAwIDAgMSAxLjQgMS40djQuOTNoMi43OU02Ljg4IDguNTZhMS42OCAxLjY4IDAgMCAwIDEuNjgtMS42OGMtLjAxLS45My0uNzUtMS42OS0xLjY4LTEuNjlhMS42OSAxLjY5IDAgMCAwLTEuNjkgMS42OWMwIC45My43NiAxLjY4IDEuNjkgMS42OG0xLjM5IDkuOTRWMTAuMTNINXY4LjM3aDMuMjd6Ii8%2BPC9zdmc%2B&logoColor=white" height="25" alt="linkedin logo" />
   </a>
-  <a href="mailto:hermancham08@gmail.com" target="_blank">
+  <a href="mailto:hermancham08@gmail.com" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="gmail logo" />
   </a>
-  <a href="https://www.instagram.com/3.herman.3" target="_blank">
+  <a href="https://www.instagram.com/3.herman.3" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="instagram logo" />
   </a>
-  <a href="https://wa.me/601151289055" target="_blank">
+  <a href="https://wa.me/601151289055" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/static/v1?message=Whatsapp&logo=whatsapp&label=&color=25D366&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="whatsapp logo" />
   </a>
   <br />
-  <a href="https://profile.herman.qzz.io" target="_blank">
+  <a href="https://profile.herman.qzz.io" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/Portfolio-7C5CFF?style=for-the-badge&logo=googlechrome&logoColor=white" height="25" alt="website logo" />
   </a>
 

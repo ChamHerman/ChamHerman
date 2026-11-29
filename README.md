@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:8B5CF6,50:6366F1,100:22D3EE&height=220&section=header&text=Cham%20Herman&fontSize=64&fontColor=ffffff&fontAlignY=35&desc=Software%20%C3%97%20AI%20Engineer&descSize=22&descAlignY=58&animation=fadeIn" width="100%" alt="Cham Herman | Software × AI Engineer" />
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:1e152a,100:9061f9&height=220&section=header&text=Cham%20Herman&fontSize=64&fontColor=ffffff&fontAlignY=35&desc=Software%20%C3%97%20AI%20%C3%97%20NPI%20&descSize=22&descAlignY=58&animation=fadeIn" width="100%" alt="Cham Herman | Software × AI × NPI" />
 
 <a href="https://github.com/ChamHerman">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=A78BFA&center=true&vCenter=true&width=640&lines=RAG+%C2%B7+LLMs+%C2%B7+Agentic+AI+Systems;Software+%C3%97+AI+Engineer;Full-stack+dev+with+Web3%2C+IoT+%26+CV;Stay+%3F%2C+Ship+%2B%2B%2B" alt="Typing animation" />
@@ -17,16 +17,20 @@
 ---
 
 ## <img src="https://api.iconify.design/lucide/compass.svg?color=%238B5CF6" width="20" height="20" align="absmiddle" alt="" /> About Me
-
-Final-year **Bachelor in Software Engineering (Hons)** student at **TAR UMT**, Kuala Lumpur (President's List, CGPA 3.93), and **Diploma in Computer Science** graduate (High Distinction, CGPA 3.98).
-
-I build full-stack products end to end, from Java EE and PHP to Flutter and React, alongside side quests in Web3, IoT, and computer vision. Currently focused on **RAG**, **LLMs**, and **Agentic AI systems**, bringing software engineering and AI together in real systems.
-
 <div align="center">
 
-| <img src="https://api.iconify.design/lucide/graduation-cap.svg?color=%238B5CF6" width="18" height="18" align="absmiddle" alt="" /> Education | <img src="https://api.iconify.design/lucide/globe.svg?color=%2322D3EE" width="18" height="18" align="absmiddle" alt="" /> Find me elsewhere |
-| --- | --- |
-| BSc (Hons) Software Engineering @ TAR UMT (CGPA 3.93)<br/>Diploma in Computer Science @ TAR UMT (CGPA 3.98) | [Portfolio](https://profile.herman.qzz.io/) · [LinkedIn](https://www.linkedin.com/in/chamherman) · [GitHub](https://github.com/ChamHerman) |
+**NPIE @Nokia | Software x AI | WSMB🥇| 8x Hackathons | SWE Undergraduate @TARUMT**
+
+Full-Stack Development + Agentic AI Systems + IoT + Web3 + IT operations
+
+Consistency + Working Smart + Continuous Learning/Shipping
+
+Currently focus on **RAG**, **LLMs**, and **Agentic AI systems**, bringing software engineering + AI together in real systems.
+
+| <img src="https://api.iconify.design/lucide/graduation-cap.svg?color=%238B5CF6" width="18" height="18" align="absmiddle" alt="" /> Education @TARUMT|
+| --- |
+| Bachelor in Software Engineering (Honours) |
+| Diploma in Computer Science |
 
 </div>
 
@@ -109,17 +113,31 @@ I build full-stack products end to end, from Java EE and PHP to Flutter and Reac
 
 ## <img src="https://api.iconify.design/lucide/link.svg?color=%238B5CF6" width="20" height="20" align="absmiddle" alt="" /> Find Me
 
-<div align="center">
+<div data-importer="socials" align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-ChamHerman-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ChamHerman)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-chamherman-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/chamherman)
-[![Portfolio](https://img.shields.io/badge/Portfolio-profile.herman.qzz.io-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white)](https://profile.herman.qzz.io/)
-[![Email](https://img.shields.io/badge/Email-hermancham08@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hermancham08@gmail.com)
+  <a href="https://www.linkedin.com/in/chamherman/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xOSAzYTIgMiAwIDAgMSAyIDJ2MTRhMiAyIDAgMCAxLTIgMkg1YTIgMiAwIDAgMS0yLTJWNWEyIDIgMCAwIDEgMi0yaDE0bS0uNSAxNS41di01LjNhMy4yNiAzLjI2IDAgMCAwLTMuMjYtMy4yNmMtLjg1IDAtMS44NC41Mi0yLjI4IDEuM3YtMS4xMUg5LjMydjguMzdoMi43OXYtNC45M2MwLS43Ny42Mi0xLjQgMS4zOS0xLjRhMS40IDEuNCAwIDAgMSAxLjQgMS40djQuOTNoMi43OU02Ljg4IDguNTZhMS42OCAxLjY4IDAgMCAwIDEuNjgtMS42OGMtLjAxLS45My0uNzUtMS42OS0xLjY4LTEuNjlhMS42OSAxLjY5IDAgMCAwLTEuNjkgMS42OWMwIC45My43NiAxLjY4IDEuNjkgMS42OG0xLjM5IDkuOTRWMTAuMTNINXY4LjM3aDMuMjd6Ii8%2BPC9zdmc%2B&logoColor=white" height="25" alt="linkedin logo" />
+  </a>
+  <a href="mailto:hermancham08@gmail.com" target="_blank">
+    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="gmail logo" />
+  </a>
+  <a href="https://www.instagram.com/3.herman.3" target="_blank">
+    <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="instagram logo" />
+  </a>
+  <a href="https://wa.me/601151289055" target="_blank">
+    <img src="https://img.shields.io/static/v1?message=Whatsapp&logo=whatsapp&label=&color=25D366&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="whatsapp logo" />
+  </a>
+  <br />
+  <a href="https://profile.herman.qzz.io" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-7C5CFF?style=for-the-badge&logo=googlechrome&logoColor=white" height="25" alt="website logo" />
+  </a>
 
 </div>
 
+
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:22D3EE,50:6366F1,100:8B5CF6&height=140&section=footer&text=Stay%20%3F%2C%20Ship%20%2B%2B%2B&fontSize=26&fontColor=ffffff&animation=blinking" width="100%" alt="Stay ?, Ship +++" />
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:1e152a,100:9061f9&height=140&section=footer&text=Stay%20%3F%2C%20Ship%20%2B%2B%2B&fontSize=26&fontColor=ffffff&animation=blinking" width="100%" alt="Stay ?, Ship +++" />
 
 </div>

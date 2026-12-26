@@ -90,6 +90,7 @@ Currently focus on **RAG**, **LLMs**, and **Agentic AI systems**, bringing softw
 
 | Project | What it does | Stack |
 | --- | --- | --- |
+| **[ESPET](https://github.com/ChamHerman/espet)** | Embodied AI companion pairing ESP32-S3 firmware with a FastAPI backend and web dashboard for voice/vision, hardware control, persistent memory, and MCP tool integrations | C (ESP-IDF) · ESP32-S3 · FastAPI · Python · React 19 · MCP |
 | **[FCR-SCS](https://github.com/ChamHerman/fcr-scs)** | Decentralized, AI-driven governance platform modernizing statutory land acquisition with valuation anomaly detection | Solidity · Ethereum · React 19 · TypeScript · Express |
 | **[Mango Ripeness Grading](https://github.com/ChamHerman/mango-ripeness-grading)** | Classical CV suite for non-destructive mango grading & real-time multi-fruit counting (98.61% accuracy, ~32.5 ms) | Python · OpenCV (CUDA/OpenCL) · scikit-learn · Streamlit |
 | **[Swarm-ResQ](https://github.com/ChamHerman/swarm-resq)** | Multi-agent disaster search-and-rescue simulation platform coordinating autonomous drone fleets via LangChain ReAct loops and FastMCP tool servers | Python · LangChain · FastMCP · Streamlit · Ollama |
